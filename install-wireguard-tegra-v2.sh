@@ -68,7 +68,7 @@ install -d -m 700 "${WG_DIR}"
 touch "${WG_CONF}"
 chmod 600 "${WG_CONF}"
 echo "In nano: paste the configuration, press Ctrl+O, Enter, then Ctrl+X."
-nano -w "${WG_CONF}"
+nano -w "${WG_CONF}" </dev/tty >/dev/tty 2>&1
 
 chmod 600 "${WG_CONF}"
 if [[ ! -s "${WG_CONF}" ]]; then
